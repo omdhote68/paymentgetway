@@ -2,8 +2,8 @@
 
 A payment form and full payment lifecycle built with React, with **no third-party payment SDK**. The gateway is simulated by a mock service in the frontend.
 
-- **Live demo:** _add your deployed URL here_
-- **Repository:** _add your GitHub URL here_
+- **Live demo:** https://paymentgetway-five.vercel.app/
+- **Repository:** https://github.com/omdhote68/paymentgetway
 
 ## Setup
 
